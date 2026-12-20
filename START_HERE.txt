@@ -1,0 +1,137 @@
+AMIT JADHAV'S WEBSITE: START HERE
+
+Your website is ready to upload to GitHub Pages. You do not need to install
+software or use a command line. The website can be hosted for free on GitHub
+using a public repository.
+
+FILES IN THIS FOLDER
+
+index.html       About page and contact information
+research.html    Research page
+teaching.html    Teaching page
+style.css        Fonts, colors, and layout
+photo.jpg        Your profile photo
+cv.pdf           Your CV, linked from the website
+README.md        A short description for the GitHub repository
+START_HERE.txt   These instructions
+
+Your three specified projects appear under Work in Progress. The website and
+CV do not include dissertation details or links to those papers. The CV copy
+does not show your phone number. Your university email and office address are
+visible. The photo is from a saved file named "Amit Jadhav final.jpg".
+
+Please review your details, CV, and photo before publishing. You can replace
+the photo or CV using the instructions below.
+
+
+1. PREVIEW THE WEBSITE
+
+Double-click the ZIP file to extract it. Open the extracted folder and
+double-click index.html. You can use the navigation at the top to open the
+Research and Teaching pages and view the CV. Keep all the files in the same
+folder so the links, photo, and formatting work.
+
+
+2. CREATE A GITHUB ACCOUNT
+
+Go to https://github.com and select Sign up. Choose a username, follow the
+instructions, and verify your email address. If you already have an account,
+sign in instead.
+
+Your username determines your free website address. For example:
+
+  GitHub username: amitjadhav
+  Repository name: amitjadhav.github.io
+  Website address: https://amitjadhav.github.io
+
+This is an example only. Use your own actual username below.
+
+
+3. CREATE YOUR WEBSITE REPOSITORY
+
+1. After signing in, click the plus sign (+) at the top right of GitHub.
+2. Click New repository.
+3. Enter YOUR-USERNAME.github.io as the repository name. Replace
+   YOUR-USERNAME with your actual GitHub username. Do not include https://.
+4. Choose Public. With a free GitHub account, GitHub Pages requires a public
+   repository, and the files you upload will be visible to everyone.
+5. Leave the option to add a README turned off and click Create repository.
+
+
+4. UPLOAD THE WEBSITE FILES
+
+1. Open the extracted website folder on your computer.
+2. On your new GitHub repository page, click "uploading an existing file".
+   If the repository already has files, click Add file > Upload files.
+3. Select all eight files in the extracted folder and drag them into the
+   GitHub upload area. Upload the individual files, not the ZIP file or the
+   folder that contains them.
+4. Wait for the uploads to finish and click Commit changes.
+5. Check the repository's Code page. index.html, research.html, teaching.html,
+   style.css, photo.jpg, and cv.pdf should all appear in the main file list,
+   not inside a subfolder.
+
+If you already uploaded the earlier version, upload all the files in this new
+package to the same repository. Commit the replacement of files with matching
+names, and keep any custom-domain CNAME file that is already there.
+
+
+5. TURN ON GITHUB PAGES
+
+1. In the repository, click Settings, then Pages in the left sidebar.
+2. Under Build and deployment, set Source to Deploy from a branch.
+3. Under Branch, choose main and / (root), then click Save.
+4. Visit https://YOUR-USERNAME.github.io, replacing YOUR-USERNAME with your
+   GitHub username. Your Settings > Pages screen also shows the address.
+
+Publishing can take up to about 10 minutes. If the site does not appear,
+check that the repository is public, the branch is main, the folder is /
+(root), and index.html is in the main file list. Check the Actions tab for a
+deployment error. A verified GitHub email may be needed.
+
+GitHub's instructions: https://docs.github.com/en/pages/quickstart
+
+
+6. MAKE CHANGES LATER
+
+To edit text:
+1. Open your repository and click the page you want to change:
+   index.html for your bio, research.html for research, or teaching.html for
+   teaching. Click the pencil icon.
+2. Find the visible text, replace it, and leave the surrounding HTML tags in
+   place. Click Commit changes. Wait a few minutes for the update.
+3. The navigation and footer appear in each HTML page. If you change your
+   email, update it in all three pages, including each mailto: address.
+
+To replace your CV or photograph:
+1. Name your new PDF exactly cv.pdf, or your new JPEG photo exactly photo.jpg.
+2. In the repository, click Add file > Upload files, upload the new file, and
+   commit the change. The file with the same name will be replaced.
+
+
+7. OPTIONAL: USE YOUR OWN DOMAIN
+
+If you own amitsjadhav.com, you can connect www.amitsjadhav.com to GitHub
+Pages. You do not need a custom domain to use the free github.io address.
+
+1. First publish and test your github.io website.
+2. In repository Settings > Pages, enter www.amitsjadhav.com under Custom
+   domain and click Save. Do this before changing your DNS records.
+3. At the company where you manage DNS, add a CNAME record:
+
+   Name / Host:    www
+   Target / Value: YOUR-USERNAME.github.io
+
+   Replace YOUR-USERNAME with your actual GitHub username. Do not include
+   https://, www, or a repository name in the target. If another www record
+   conflicts, ask your DNS provider how to resolve it.
+4. In Settings > Pages, enable Enforce HTTPS when it becomes available. DNS
+   changes and the HTTPS certificate can take up to 24 hours.
+
+For the bare domain amitsjadhav.com, follow GitHub's apex-domain instructions.
+GitHub also recommends verifying your domain. Do not delete existing DNS
+records without checking what they are used for.
+
+https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site
+
+The website is not online until you upload the files and enable GitHub Pages.
